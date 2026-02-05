@@ -23,7 +23,6 @@ Enter your ingredients, and it suggests a recipe instantly! Perfect for quick co
 
 Try it online: **[Live Demo](https://recipesuggestions.streamlit.app/)**  
 
-```![Recipe Chatbot Demo](https://recipesuggestions.streamlit.app/) ```
 *Interactive and beautiful UI for instant recipe suggestions*
 
 ---

@@ -1,0 +1,22 @@
+recipes = [
+    "Ingredients: egg, onion. Recipe: Egg Onion Omelette. Beat eggs, saute onions, cook together.",
+    "Ingredients: potato, tomato. Recipe: Potato Tomato Curry with spices.",
+    "Ingredients: rice, egg. Recipe: Egg Fried Rice with soy sauce.",
+    "Ingredients: bread, egg. Recipe: Egg Sandwich with butter.",
+    "Ingredients: onion, tomato. Recipe: Onion Tomato Sabzi.",
+    "Ingredients: paneer, onion. Recipe: Paneer Onion Stir Fry.",
+    "Ingredients: chicken, onion. Recipe: Chicken Onion Masala.",
+    "Ingredients: milk, sugar. Recipe: Sweet Milk Dessert.",
+    "Ingredients: flour, water. Recipe: Basic Roti.",
+    "Ingredients: cheese, bread. Recipe: Cheese Toast.",
+    "Ingredients: carrot, potato. Recipe: Veg Curry.",
+    "Ingredients: cabbage, onion. Recipe: Cabbage Stir Fry.",
+    "Ingredients: egg, cheese. Recipe: Cheesy Scrambled Eggs.",
+    "Ingredients: tomato, bread. Recipe: Tomato Bruschetta.",
+    "Ingredients: pasta, tomato. Recipe: Tomato Pasta.",
+    "Ingredients: rice, vegetables. Recipe: Vegetable Pulao.",
+    "Ingredients: banana, milk. Recipe: Banana Milkshake.",
+    "Ingredients: apple, sugar. Recipe: Apple Compote.",
+    "Ingredients: lentils, onion. Recipe: Dal Tadka.",
+    "Ingredients: spinach, paneer. Recipe: Palak Paneer."
+]

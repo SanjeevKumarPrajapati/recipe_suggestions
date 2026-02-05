@@ -1,0 +1,19 @@
+# Web framework
+streamlit
+
+# LangChain core and community libraries
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+
+# HuggingFace embeddings and transformers
+transformers
+sentence-transformers
+torch
+
+# Vector store for recipes
+chromadb
+
+# Optional utils
+typing-extensions

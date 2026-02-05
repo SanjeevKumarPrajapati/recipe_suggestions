@@ -7,7 +7,7 @@ from langchain_core.runnables import RunnableParallel,RunnablePassthrough,Runnab
 from recipes import recipes
 from langchain_core.output_parsers import StrOutputParser
 
-GROQ_API_KEY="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"
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 
 # ---------- LOAD EMBEDDINGS ----------
 embedding=HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
